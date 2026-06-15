@@ -2,7 +2,10 @@
 
 Нативная Windows-версия голосового ассистента JArbis на C++17.
 
-## v1.0.0-cpp.31
+> **Гибридный режим (рекомендуется):** Python HUD из репозитория [JArbis](https://github.com/celxca2282-blip/JArbis) + этот C++ движок.  
+> Клонируйте оба репо **рядом** (`C:\JArbis` + `C:\JArbisC++`), соберите `scripts\setup.bat`, запускайте `C:\JArbis\ZAPUSTIT.bat`.
+
+## v1.0.0-cpp.36
 
 - **Piper** — `--output_raw` в память, PCM-кэш, прогрев при старте (без WAV на диске)
 - **command_registry** — фразы/LLM-hints как в Python
