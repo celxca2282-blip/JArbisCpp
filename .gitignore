@@ -23,3 +23,4 @@ CMakeFiles/
 /third_party/vosk/
 /third_party/whisper/
 /third_party/*.zip
+/third_party/*.download

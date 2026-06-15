@@ -85,14 +85,19 @@ if errorlevel 1 (
 )
 
 echo.
-echo Загрузка нативного голоса (whisper + piper + vosk)...
-powershell -NoProfile -ExecutionPolicy Bypass -File "%ROOT%\scripts\download_voice_deps.ps1" -Root "%ROOT%"
+echo Лёгкие зависимости голоса (piper + vosk dll, ~40 МБ)...
+powershell -NoProfile -ExecutionPolicy Bypass -File "%ROOT%\scripts\download_voice_deps.ps1" -Root "%ROOT%" -EssentialsOnly
 if errorlevel 1 (
-    echo Предупреждение: не удалось скачать голосовые зависимости. Запустите scripts\download_voice_deps.ps1 вручную.
+    echo Предупреждение: piper/vosk dll не скачались. Запустите scripts\download_voice_deps.ps1 -EssentialsOnly
 )
 
 echo.
 echo Готово: build\Release\jarbis.exe
+echo.
+echo Модели Whisper/Vosk (~500+ МБ) НЕ качаются автоматически.
+echo   В гибриде Python использует C:\JArbis\data\ — install.bat скачает голос там.
+echo   Или вручную: scripts\download_voice_deps.ps1 -WhisperModel tiny
+echo.
 echo Релизный zip: scripts\make_release.bat  (slim: make_release.bat slim)
 echo CUDA Whisper: set JARBIS_WHISPER_CUDA=1 ^&^& scripts\setup.bat
 pause
