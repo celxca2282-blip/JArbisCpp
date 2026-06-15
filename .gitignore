@@ -1,0 +1,25 @@
+/build/
+/out/
+/dist/
+/.vs/
+/.vscode/
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.exe
+!scripts/*.exe
+/data/
+.env
+/data/jarvis.log
+/data/temp/
+
+# Голосовые зависимости — scripts/download_voice_deps.ps1
+/third_party/piper/
+/third_party/vosk/
+/third_party/whisper/
+/third_party/*.zip
